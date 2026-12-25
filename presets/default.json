@@ -1,0 +1,11 @@
+{
+  "show_crosshair": true,
+  "show_dot": true,
+  "outline": true,
+  "gap": 6.0,
+  "length": 10.0,
+  "thickness": 2.0,
+  "dot_radius": 2.0,
+  "color": [0.15, 1.0, 0.45, 0.95],
+  "notes": "Server / IP:\nCallouts:\nBuild order:\n"
+}
